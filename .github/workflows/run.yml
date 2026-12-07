@@ -2,7 +2,7 @@ name: 刷步数
 
 on:
   schedule:
-    - cron: '18 04,06 * * *'
+    - cron: '46 04,06 * * *'
    #   timezone: Asia/Shanghai
   workflow_dispatch:
 
