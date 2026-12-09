@@ -1,4 +1,4 @@
-name: 测试刷步数
+name: 刷步数
 on:
   schedule:
     - cron: '27 04 * * *'
