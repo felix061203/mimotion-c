@@ -1,8 +1,8 @@
 name: 刷步数
 on:
   schedule:
-    - cron: '39 12,13 * * *'
-    - cron: '39 12,13 * * *'
+    - cron: '15 12,13 * * *'
+    - cron: '15 12,13 * * *'
   workflow_dispatch:
 
 concurrency:
